@@ -2,7 +2,7 @@
 layout: post
 category: Engineering
 title: 'Demystifying Flutter Architecture: Understanding iOS Menu System Through a Restaurant Metaphor'
-date: 2025-07-24
+date: 2025-07-24 18:00:00
 permalink: /posts/2025/07/flutter-architecture-restaurant-metaphor/
 tags:
   - flutter
