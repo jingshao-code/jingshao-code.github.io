@@ -237,6 +237,9 @@ ul { margin: 0; padding-left: 1.3em; }
   color: var(--faint);
 }
 
+.visitor-map { width: 240px; max-width: 100%; margin: 0 auto 16px; }
+.visitor-map img, .visitor-map canvas, .visitor-map iframe { max-width: 100% !important; height: auto; }
+
 /* ---------- Blog ---------- */
 .page-title { font-size: 28px; color: var(--accent); }
 .page-intro { margin-top: 6px; color: var(--muted); }

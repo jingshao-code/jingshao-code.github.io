@@ -12,6 +12,10 @@ author:
   github: "https://github.com/jingshao-code"
   linkedin: "https://www.linkedin.com/in/jing-shao-7b6356276"
 
+# Visitor map in the footer (mapmyvisitors.com). Paste the value after "d=" from the
+# widget code here; leave empty to hide the map.
+visitor_map_id: ""
+
 markdown: kramdown
 kramdown:
   input: GFM

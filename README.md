@@ -13,6 +13,7 @@ Source of <https://jingshao-code.github.io/>. Plain Jekyll, built by GitHub Page
 | Teaching | `_data/teaching.yml` |
 | Services | `_data/service.yml` |
 | Profile photo | `assets/img/avatar.jpg` |
+| Visitor map in the footer | `visitor_map_id` in `_config.yml` |
 | Colors, fonts, page width | `assets/css/style.css` (`--page-width` at the top) |
 
 ## Writing a blog post
