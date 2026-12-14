@@ -81,7 +81,7 @@ ul { margin: 0; padding-left: 1.3em; }
   width: max-content;
   margin-left: auto;
   gap: 16px;
-  padding: 8px 4px 8px 0;
+  padding: 8px 0;
   font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
