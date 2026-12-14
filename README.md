@@ -9,7 +9,7 @@ Source of <https://jingshao-code.github.io/>. Plain Jekyll, built by GitHub Page
 | Bio and photo caption | `index.html` |
 | News | `_data/news.yml` |
 | Publications | `_data/publications.yml` (thumbnails go in `assets/img/pubs/`) |
-| Industry experience | `_data/experience.yml` (logos go in `assets/img/logos/`) |
+| Experience | `_data/experience.yml` (logos go in `assets/img/logos/`) |
 | Teaching | `_data/teaching.yml` |
 | Services | `_data/service.yml` |
 | Profile photo | `assets/img/avatar.jpg` |
