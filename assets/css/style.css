@@ -111,7 +111,6 @@ ul { margin: 0; padding-left: 1.3em; }
 }
 .hero-links { margin: 16px 0 0; text-align: left !important; }
 .hero-links a { white-space: nowrap; }
-.hero-links svg { width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
 .hero-side { flex: 0 0 200px; }
 .hero-photo {
   display: block;
