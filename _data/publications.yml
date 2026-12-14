@@ -1,0 +1,24 @@
+# One entry per paper, in the order shown on the page.
+#   status: accepted (green badge) | preprint (gray badge) | oral (gold badge)
+#   authors: write your own name as **Jing Shao** to bold it; keep * for equal contribution.
+#   links: {name, url} pairs; a link with `bib: true` instead of a url opens the `bibtex` text below the paper.
+- title: "Jailbreak-AudioBench: In-Depth Evaluation and Analysis of Jailbreak Threats for Large Audio Language Models"
+  authors: "Hao Cheng*, Erjia Xiao*, **Jing Shao***, Yichi Wang, Le Yang, Chao Shen, Philip Torr, Jindong Gu, Renjing Xu"
+  venue: "NeurIPS 2025"
+  status: accepted
+  image: "jailbreak-audiobench.png"
+  links:
+    - name: "Paper"
+      url: "https://proceedings.neurips.cc/paper_files/paper/2025/file/0ff38d72a2e0aa6dbe42de83a17b2223-Paper-Datasets_and_Benchmarks_Track.pdf"
+    - name: "BIB"
+      bib: true
+    - name: "Project"
+      url: "https://researchtopic.github.io/Jailbreak-AudioBench_Page/"
+  bibtex: |
+    @article{cheng2026jailbreak,
+      title={Jailbreak-audiobench: In-depth evaluation and analysis of jailbreak threats for large audio language models},
+      author={Cheng, Hao and Xiao, Erjia and Shao, Jing and Wang, Yichi and Yang, Le and Shen, Chao and Torr, Philip and Gu, Jindong and Xu, Renjing},
+      journal={Advances in Neural Information Processing Systems},
+      volume={38},
+      year={2026}
+    }

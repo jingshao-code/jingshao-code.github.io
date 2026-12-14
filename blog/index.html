@@ -1,0 +1,29 @@
+---
+layout: default
+title: Blog
+description: "Notes on papers I read, thoughts on research, and reflections on life."
+permalink: /blog/
+---
+<section class="blog-list">
+  <h1 class="page-title">Blog <span class="title-emoji" aria-hidden="true">🦋</span></h1>
+  <p class="page-intro">Notes on papers I read, thoughts on research, and reflections on life.</p>
+
+  <p class="blog-filter" id="blog-filter" aria-label="Filter posts by category">
+    <button type="button" class="active" data-filter="all" aria-pressed="true">All</button>{% for cat in site.data.blog_categories %} /
+    <button type="button" data-filter="{{ cat | escape }}" aria-pressed="false">{{ cat }}</button>{% endfor %}
+  </p>
+
+  <ul class="post-list" id="post-list">
+    {% for post in site.posts %}
+    <li class="post-item" data-category="{{ post.category | escape }}">
+      <div class="post-item-head">
+        <a class="post-item-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <time class="post-item-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      </div>
+      <p class="post-item-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncatewords: 45 }}</p>
+      {% if post.category %}<div class="post-tags"><span class="tag">{{ post.category }}</span></div>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="muted blog-empty" id="blog-empty" hidden><em>No posts here yet.</em></p>
+</section>

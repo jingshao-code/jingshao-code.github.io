@@ -1,0 +1,6 @@
+# Categories shown as filters on the blog page, in this order.
+# A post picks one with `category: <name>` in its front matter.
+- "Paper Notes"
+- "Research"
+- "Engineering"
+- "Life"

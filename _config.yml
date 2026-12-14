@@ -1,0 +1,32 @@
+title: "Jing Shao"
+description: "Jing Shao's personal website: research interests, publications, news, and blog."
+url: "https://jingshao-code.github.io"
+baseurl: ""
+lang: en
+
+author:
+  name: "Jing Shao"
+  name_cn: "邵晶"
+  email: "im.shaojing@gmail.com"
+  scholar: "https://scholar.google.com/citations?user=cqqQyRYAAAAJ"
+  github: "https://github.com/jingshao-code"
+  linkedin: "https://www.linkedin.com/in/jing-shao-7b6356276"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+highlighter: rouge
+excerpt_separator: "<!--more-->"
+permalink: /posts/:year/:month/:title/
+timezone: America/Phoenix
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

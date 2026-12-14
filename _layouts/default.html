@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  {% seo title=false %}
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon-32x32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+  {% feed_meta %}
+</head>
+<body>
+  {% assign home = '/' | relative_url %}
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-name" href="{{ home }}">{{ site.author.name }}</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="{{ home }}#news">News</a>
+          <a href="{{ home }}#publications">Publications</a>
+          <a href="{{ home }}#experience">Experience</a>
+          <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' or page.layout == 'post' %} class="active" aria-current="page"{% endif %}>Blog <span aria-hidden="true">🦋</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap site-main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</div>
+    <div>Last update: {{ site.time | date: '%B %-d, %Y' }}</div>
+  </footer>
+
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
+</body>
+</html>

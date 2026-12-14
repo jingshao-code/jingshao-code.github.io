@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="post">
+  <a class="back-link" href="{{ '/blog/' | relative_url }}">&larr; All posts</a>
+  <h1 class="post-title">{{ page.title }}</h1>
+  <div class="post-meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+    {% if page.category %}<span class="tag">{{ page.category }}</span>{% endif %}
+  </div>
+  <div class="post-body">
+    {{ content }}
+  </div>
+</article>

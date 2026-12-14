@@ -1,0 +1,15 @@
+# Industry experience, newest first.
+#   logo: file in assets/img/logos/ (optional)   topic: one short line under the role (optional)
+- org: "X-Humanoid"
+  url: "https://x-humanoid.com/"
+  logo: "x-humanoid.png"
+  role: "Research Intern"
+  topic: "Research on Embodied AI and AI safety, including world models and VLA systems for humanoid robotics."
+  date: "May 2025 – Sep 2025"
+
+- org: "Google Summer of Code"
+  url: "https://summerofcode.withgoogle.com/"
+  logo: "gsoc.png"
+  role: "Software Developer"
+  topic: "Contributed to the open-source Google Flutter framework and engine."
+  date: "May 2025 – Aug 2025"
