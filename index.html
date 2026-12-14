@@ -92,6 +92,7 @@ layout: default
         <td class="exp-role">
           <div>{{ job.role }}</div>
           {% if job.topic %}<div class="exp-topic">{{ job.topic }}</div>{% endif %}
+          {% if job.mentors and job.mentors.size > 0 %}<div class="exp-topic">{% if job.mentors.size > 1 %}Mentors{% else %}Mentor{% endif %}: {% for m in job.mentors %}{% if m.url %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>{% endif %}
         </td>
         <td class="exp-date">{{ job.date }}</td>
       </tr>

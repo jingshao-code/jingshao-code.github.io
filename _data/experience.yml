@@ -1,15 +1,25 @@
 # Experience, newest first.
-#   logo: file in assets/img/logos/ (optional)   topic: one short line under the role (optional, accepts HTML links)
+#   logo: file in assets/img/logos/ (optional)
+#   topic: one short line under the role (optional)
+#   mentors: list of {name, url}, shown on their own line (optional)
 - org: "X-Humanoid"
   url: "https://x-humanoid.com/"
   logo: "x-humanoid.png"
   role: "Research Intern"
-  topic: "Research on Embodied AI and AI safety, including world models and VLA systems for humanoid robotics. Mentored by <a href=\"https://chaducheng.github.io/\">Hao Cheng</a> and <a href=\"https://jonyzhang2023.github.io/\">Qiang Zhang</a>."
+  topic: "Research on Embodied AI and AI safety, including world models and VLA systems for humanoid robotics."
+  mentors:
+    - name: "Hao Cheng"
+      url: "https://chaducheng.github.io/"
+    - name: "Qiang Zhang"
+      url: "https://jonyzhang2023.github.io/"
   date: "May 2025 – Sep 2025"
 
 - org: "Google Summer of Code"
   url: "https://summerofcode.withgoogle.com/"
   logo: "gsoc.png"
   role: "Software Developer"
-  topic: "Contributed to the open-source Google Flutter framework and engine. Mentored by <a href=\"https://www.linkedin.com/in/justinmccandless/\">Justin McCandless</a>."
+  topic: "Contributed to the open-source Google Flutter framework and engine."
+  mentors:
+    - name: "Justin McCandless"
+      url: "https://www.linkedin.com/in/justinmccandless/"
   date: "May 2025 – Aug 2025"
