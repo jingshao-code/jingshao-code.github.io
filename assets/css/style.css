@@ -2,8 +2,8 @@
   --text: #232129;
   --muted: #5b6472;
   --faint: #8b93a1;
-  --accent: #1e40af;
-  --accent-hover: #f29900;
+  --accent: #1772d0;
+  --accent-hover: #f09228;
   --rule: #e2e8f0;
   --panel: #f6f8fc;
   --page-width: 900px;
@@ -165,7 +165,7 @@ ul { margin: 0; padding-left: 1.3em; }
   border-radius: 10px;
   transition: background 0.2s ease, box-shadow 0.2s ease;
 }
-.pub-row:hover { background: #f4f8ff; box-shadow: 0 2px 14px rgba(30, 64, 175, 0.08); }
+.pub-row:hover { background: #f4f8ff; box-shadow: 0 2px 14px rgba(23, 114, 208, 0.08); }
 .pub-img {
   flex: 0 0 210px;
   height: 126px;
