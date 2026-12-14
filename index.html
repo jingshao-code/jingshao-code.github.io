@@ -115,7 +115,7 @@ layout: default
   {% assign teach_groups = site.data.teaching | group_by: "role" %}
   <ul class="bullet-list indented">
     {% for g in teach_groups %}
-    <li>{{ g.name }}
+    <li><strong>{{ g.name }}</strong>
       <ul class="teach-list">
         {% for t in g.items %}
         <li>{{ t.course | escape }}{% if t.school %}, {% if t.school_url %}<a href="{{ t.school_url }}">{{ t.school }}</a>{% else %}{{ t.school }}{% endif %}{% endif %}, {{ t.term }}</li>
