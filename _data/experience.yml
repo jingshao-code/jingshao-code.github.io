@@ -4,7 +4,7 @@
   url: "https://x-humanoid.com/"
   logo: "x-humanoid.png"
   role: "Research Intern"
-  topic: "Research on Embodied AI and AI safety, including world models and VLA systems for humanoid robotics."
+  topic: "Research on Embodied AI and AI safety, including world models and VLA systems for humanoid robotics. Advised by <a href=\"https://chaducheng.github.io/\">Hao Cheng</a> and <a href=\"https://jonyzhang2023.github.io/\">Qiang Zhang</a>."
   date: "May 2025 – Sep 2025"
 
 - org: "Google Summer of Code"
