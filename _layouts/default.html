@@ -32,13 +32,17 @@
   </main>
 
   <footer class="site-footer">
-    {% if site.visitor_map_id and site.visitor_map_id != "" %}
-    <div class="visitor-map">
-      <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.visitor_map_id }}&cl=ffffff&w=a"></script>
+    <div class="footer-inner">
+      {% if site.visitor_map_id and site.visitor_map_id != "" %}
+      <div class="visitor-map">
+        <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.visitor_map_id }}&cl=ffffff&w=a"></script>
+      </div>
+      {% endif %}
+      <div class="footer-text">
+        <div>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</div>
+        <div>Last update: {{ site.time | date: '%B %-d, %Y' }}</div>
+      </div>
     </div>
-    {% endif %}
-    <div>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</div>
-    <div>Last update: {{ site.time | date: '%B %-d, %Y' }}</div>
   </footer>
 
   <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
