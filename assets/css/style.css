@@ -243,7 +243,8 @@ ul { margin: 0; padding-left: 1.3em; }
 .visitor-map { flex: 0 0 200px; width: 200px; }
 .footer-text:not(:only-child) { text-align: right; }
 .visitor-map img, .visitor-map canvas, .visitor-map iframe { max-width: 100% !important; height: auto; }
-/* The widget prints its 30-day date range above the map; keep only the pageview count. */
+/* The widget prints a pageview count and a 30-day date range above the map; show the map only. */
+.visitor-map .mapmyvisitors-visitors,
 .visitor-map .mapmyvisitors-date { display: none !important; }
 .visitor-map #mapmyvisitors-widget { min-height: 0 !important; }
 
