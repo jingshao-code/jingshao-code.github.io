@@ -1,5 +1,5 @@
 # Experience, newest first.
-#   logo: file in assets/img/logos/ (optional)   topic: one short line under the role (optional)
+#   logo: file in assets/img/logos/ (optional)   topic: one short line under the role (optional, accepts HTML links)
 - org: "X-Humanoid"
   url: "https://x-humanoid.com/"
   logo: "x-humanoid.png"
@@ -11,5 +11,5 @@
   url: "https://summerofcode.withgoogle.com/"
   logo: "gsoc.png"
   role: "Software Developer"
-  topic: "Contributed to the open-source Google Flutter framework and engine."
+  topic: "Contributed to the open-source Google Flutter framework and engine. Mentor: <a href=\"https://www.linkedin.com/in/justinmccandless/\">Justin McCandless</a>."
   date: "May 2025 – Aug 2025"
