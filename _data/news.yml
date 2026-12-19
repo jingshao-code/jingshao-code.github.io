@@ -1,7 +1,7 @@
 # Newest first. "text" accepts HTML (<strong>, <a href="...">).
 - date: "Dec 2026"
   emoji: "🎉"
-  text: "Two papers accepted to <strong>ICLR 2027</strong>."
+  text: "Two first-author papers accepted to <strong>ICLR 2027</strong>."
 - date: "Oct 2026"
   emoji: "🏆"
   text: "Received the Tinker Research Grant from Thinking Machines Lab."
