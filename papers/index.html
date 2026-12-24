@@ -25,15 +25,14 @@ permalink: /papers/
     {% for p in papers %}
     <li class="post-item paper-item" data-tags="{{ p.tags | join: '|' | escape }}">
       <div class="post-item-head">
-        <a class="post-item-title" href="{{ p.url }}">{{ p.title | escape }}</a>
+        <a class="post-item-title" href="{% if p.note %}{{ p.note | relative_url }}{% else %}{{ p.url }}{% endif %}">{{ p.title | escape }}</a>
         <time class="post-item-date" datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: '%b %-d, %Y' }}</time>
       </div>
       {% if p.authors or p.venue %}<div class="paper-meta">{{ p.authors | escape }}{% if p.authors and p.venue %} · {% endif %}{{ p.venue | escape }}</div>{% endif %}
       {% if p.summary %}<p class="paper-text">{{ p.summary | escape }}</p>{% endif %}
-      {% if p.tags or p.note %}
+      {% if p.tags %}
       <div class="paper-foot">
         {% for tag in p.tags %}<button type="button" class="tag" data-tag="{{ tag | escape }}">{{ tag | escape }}</button>{% endfor %}
-        {% if p.note %}<a class="paper-note" href="{{ p.note | relative_url }}">Read my notes →</a>{% endif %}
       </div>
       {% endif %}
     </li>

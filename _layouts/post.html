@@ -8,16 +8,15 @@ layout: default
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
     {% if page.category %}<span class="tag">{{ page.category }}</span>{% endif %}
   </div>
+  <div class="post-body">
+    {{ content }}
+  </div>
   {% if page.paper %}
   <div class="paper-box">
-    <div class="paper-box-label">Paper</div>
+    <div class="paper-box-label">Original paper</div>
     <a class="paper-box-title" href="{{ page.paper.url }}">{{ page.paper.title | escape }}</a>
     {% if page.paper.authors or page.paper.venue %}<div class="paper-box-meta">{{ page.paper.authors | escape }}{% if page.paper.authors and page.paper.venue %} · {% endif %}{{ page.paper.venue | escape }}</div>{% endif %}
     <div class="paper-box-links"><a href="{{ page.paper.url }}">Paper</a>{% if page.paper.code %} / <a href="{{ page.paper.code }}">Code</a>{% endif %}{% if page.paper.project %} / <a href="{{ page.paper.project }}">Project</a>{% endif %}</div>
   </div>
   {% endif %}
-  <div class="post-body">
-    {{ content }}
-  </div>
-  {% if page.paper %}<p class="post-source">Original paper: <a href="{{ page.paper.url }}">{{ page.paper.title | escape }}</a></p>{% endif %}
 </article>

@@ -6,7 +6,8 @@
 #   venue:   e.g. "CoRL 2024" or "arXiv 2026"            (optional)
 #   tags:    e.g. [VLA] or [World Models]; new tags show up in the filter by themselves
 #   summary: one or two sentences                        (optional)
-#   note:    link to a longer note, e.g. a blog post     (optional)
+#   note:    address of your note on this paper          (optional; the title then opens the
+#            note, which links to the paper at the bottom; without it the title opens the paper)
 #
 # Example:
 # - date: "2026-12-24"
