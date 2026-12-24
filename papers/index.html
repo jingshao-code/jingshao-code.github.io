@@ -10,9 +10,11 @@ permalink: /papers/
 {% assign all_tags = all_tags | uniq | sort_natural %}
 <section class="blog-list">
   <h1 class="page-title">Daily Paper</h1>
+  {% if papers.size == 0 %}
+  <p class="muted blog-empty"><em>Coming soon.</em></p>
+  {% else %}
   <p class="paper-count">{{ papers.size }} {% if papers.size == 1 %}paper{% else %}papers{% endif %} so far</p>
 
-  {% if papers.size > 0 %}
   <div class="paper-tools">
     <p class="blog-filter" id="paper-filter" aria-label="Filter papers by tag">
       <button type="button" class="active" data-filter="all" aria-pressed="true">All</button>{% for tag in all_tags %} /

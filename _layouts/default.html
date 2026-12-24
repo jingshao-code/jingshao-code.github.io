@@ -22,7 +22,7 @@
           <a href="{{ home }}#news">News</a>
           <a href="{{ home }}#publications">Publications</a>
           <a href="{{ home }}#experience">Experience</a>
-          {% if site.data.daily_papers.size > 0 %}<a href="{{ '/papers/' | relative_url }}"{% if page.url contains '/papers/' or page.paper %} class="active" aria-current="page"{% endif %}>Daily Paper</a>{% endif %}
+          <a href="{{ '/papers/' | relative_url }}"{% if page.url contains '/papers/' or page.paper %} class="active" aria-current="page"{% endif %}>Daily Paper</a>
           <a href="{{ '/blog/' | relative_url }}"{% assign blog_page = false %}{% if page.url contains '/blog/' %}{% assign blog_page = true %}{% endif %}{% if page.layout == 'post' %}{% unless page.paper %}{% assign blog_page = true %}{% endunless %}{% endif %}{% if blog_page %} class="active" aria-current="page"{% endif %}><span class="nav-emoji" aria-hidden="true">🦋</span>Blog</a>
         </div>
       </nav>
