@@ -10,6 +10,7 @@
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
   {% feed_meta %}
+  {% if page.math %}<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>{% endif %}
 </head>
 <body>
   {% assign home = '/' | relative_url %}
@@ -21,8 +22,8 @@
           <a href="{{ home }}#news">News</a>
           <a href="{{ home }}#publications">Publications</a>
           <a href="{{ home }}#experience">Experience</a>
-          {% if site.data.daily_papers.size > 0 %}<a href="{{ '/papers/' | relative_url }}"{% if page.url contains '/papers/' %} class="active" aria-current="page"{% endif %}>Daily Paper</a>{% endif %}
-          <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' or page.layout == 'post' %} class="active" aria-current="page"{% endif %}><span class="nav-emoji" aria-hidden="true">🦋</span>Blog</a>
+          {% if site.data.daily_papers.size > 0 %}<a href="{{ '/papers/' | relative_url }}"{% if page.url contains '/papers/' or page.paper %} class="active" aria-current="page"{% endif %}>Daily Paper</a>{% endif %}
+          <a href="{{ '/blog/' | relative_url }}"{% assign blog_page = false %}{% if page.url contains '/blog/' %}{% assign blog_page = true %}{% endif %}{% if page.layout == 'post' %}{% unless page.paper %}{% assign blog_page = true %}{% endunless %}{% endif %}{% if blog_page %} class="active" aria-current="page"{% endif %}><span class="nav-emoji" aria-hidden="true">🦋</span>Blog</a>
         </div>
       </nav>
     </div>

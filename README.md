@@ -36,6 +36,8 @@ One or two sentences that show up as the summary on the blog page.
 The rest of the post. Images go in `assets/img/blog/`.
 ```
 
+For a long note on a paper, add `paper:` (with `title`, `url`, and optionally `authors`, `venue`, `code`, `project`) to the front matter: the post then shows a box linking to the original paper, and its back link goes to Daily Paper. Add `math: true` to use formulas (`$$ ... $$`). Put the post's address in the `note:` field of that paper's entry in `_data/daily_papers.yml`.
+
 `category` is one of the names in `_data/blog_categories.yml` (Paper Notes, Research, Engineering, Life); it drives the filter on the blog page.
 
 Push to `main` and the post appears at `/blog/` about a minute later.
