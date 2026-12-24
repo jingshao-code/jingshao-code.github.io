@@ -10,7 +10,7 @@ Source of <https://jingshao-code.github.io/>. Plain Jekyll, built by GitHub Page
 | News | `_data/news.yml` |
 | Publications | `_data/publications.yml` (thumbnails go in `assets/img/pubs/`) |
 | Experience | `_data/experience.yml` (logos go in `assets/img/logos/`) |
-| Daily Paper | `_data/daily_papers.yml` |
+| Wingbeat (daily paper list, `/papers/`) | `_data/daily_papers.yml` |
 | Teaching | `_data/teaching.yml` |
 | Services | `_data/service.yml` |
 | Profile photo | `assets/img/avatar.jpg` |
@@ -36,7 +36,7 @@ One or two sentences that show up as the summary on the blog page.
 The rest of the post. Images go in `assets/img/blog/`.
 ```
 
-For a long note on a paper, add `paper:` (with `title`, `url`, and optionally `authors`, `venue`, `code`, `project`) to the front matter: the post then ends with a box linking to the original paper, and its back link goes to Daily Paper. Add `math: true` to use formulas (`$$ ... $$`). Put the post's address in the `note:` field of that paper's entry in `_data/daily_papers.yml`. The title in the Daily Paper list then opens the note instead of the paper.
+For a long note on a paper, add `paper:` (with `title`, `url`, and optionally `authors`, `venue`, `code`, `project`) to the front matter: the post then ends with a box linking to the original paper, and its back link goes to Wingbeat. Add `math: true` to use formulas (`$$ ... $$`). Put the post's address in the `note:` field of that paper's entry in `_data/daily_papers.yml`. The title in the Wingbeat list then opens the note instead of the paper.
 
 `category` is one of the names in `_data/blog_categories.yml` (Paper Notes, Research, Engineering, Life); it drives the filter on the blog page.
 

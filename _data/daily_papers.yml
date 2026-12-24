@@ -1,4 +1,4 @@
-# Daily Paper list. One entry per paper, any order (the page sorts by date, newest first).
+# Wingbeat: the daily paper list shown at /papers/. One entry per paper, any order (the page sorts by date, newest first).
 #   date:    the day you read it, "YYYY-MM-DD"
 #   title:   paper title
 #   url:     link to the paper
