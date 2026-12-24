@@ -10,6 +10,7 @@ Source of <https://jingshao-code.github.io/>. Plain Jekyll, built by GitHub Page
 | News | `_data/news.yml` |
 | Publications | `_data/publications.yml` (thumbnails go in `assets/img/pubs/`) |
 | Experience | `_data/experience.yml` (logos go in `assets/img/logos/`) |
+| Daily Paper | `_data/daily_papers.yml` (the menu item appears once the list has an entry) |
 | Teaching | `_data/teaching.yml` |
 | Services | `_data/service.yml` |
 | Profile photo | `assets/img/avatar.jpg` |

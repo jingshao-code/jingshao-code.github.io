@@ -364,3 +364,23 @@ ul { margin: 0; padding-left: 1.3em; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- Daily Paper ---------- */
+.paper-count { margin-top: 4px; font-size: 14px; color: var(--faint); }
+.paper-tools { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; margin-top: 18px; }
+.paper-tools .blog-filter { margin: 0; }
+.paper-search { width: 190px; padding: 4px 9px; border: 1px solid var(--rule); border-radius: 4px; font: inherit; font-size: 14px; color: var(--text); background: #fff; }
+.paper-search:focus { outline: none; border-color: var(--accent); }
+.paper-item[hidden] { display: none; }
+.paper-meta { margin-top: 2px; font-size: 14px; color: var(--muted); }
+.paper-text { margin: 8px 0 0; color: #3f4652; }
+.paper-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
+.paper-foot .tag { border: 0; cursor: pointer; }
+.paper-foot .tag:hover { color: var(--accent-hover); }
+.paper-note { margin-left: 6px; font-size: 14px; }
+.paper-more { margin-top: 16px; text-align: center; }
+.paper-more button { padding: 0; border: 0; background: none; font: inherit; color: var(--accent); cursor: pointer; }
+.paper-more button:hover { color: var(--accent-hover); text-decoration: underline; }
+@media (max-width: 700px) {
+  .paper-search { width: 100%; }
+}

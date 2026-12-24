@@ -48,6 +48,59 @@
     });
   }
 
+  // Daily Paper: filter by tag and by search text; without a filter, show the newest 30 first
+  var pFilter = document.getElementById('paper-filter');
+  var pSearch = document.getElementById('paper-search');
+  var pList = document.getElementById('paper-list');
+  var pEmpty = document.getElementById('paper-empty');
+  var pMore = document.getElementById('paper-more');
+  if (pFilter && pSearch && pList && pEmpty && pMore) {
+    var pItems = Array.prototype.slice.call(pList.querySelectorAll('.paper-item'));
+    var pWant = 'all';
+    var pLimit = 30;
+    var pApply = function () {
+      var q = pSearch.value.trim().toLowerCase();
+      var browsing = pWant === 'all' && !q;
+      var matched = 0;
+      pItems.forEach(function (li) {
+        var tags = li.getAttribute('data-tags').split('|');
+        var ok = (pWant === 'all' || tags.indexOf(pWant) !== -1) &&
+          (!q || li.textContent.toLowerCase().indexOf(q) !== -1);
+        if (ok) matched++;
+        li.hidden = !ok || (browsing && matched > pLimit);
+      });
+      pEmpty.hidden = matched > 0;
+      pMore.hidden = !(browsing && matched > pLimit);
+      Array.prototype.forEach.call(pFilter.querySelectorAll('button'), function (b) {
+        var on = b.getAttribute('data-filter') === pWant;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    };
+    pFilter.addEventListener('click', function (e) {
+      var b = e.target.closest('button');
+      if (!b) return;
+      pWant = b.getAttribute('data-filter');
+      pApply();
+    });
+    pList.addEventListener('click', function (e) {
+      var b = e.target.closest('.tag');
+      if (!b) return;
+      pWant = b.getAttribute('data-tag');
+      pApply();
+    });
+    pSearch.addEventListener('input', pApply);
+    pMore.addEventListener('click', function () { pLimit += 30; pApply(); });
+    pApply();
+  }
+
+  // Small screens: the menu scrolls sideways, so bring the current page's link into view
+  var navBox = document.querySelector('.site-nav');
+  var navActive = navBox && navBox.querySelector('a.active');
+  if (navActive) {
+    navBox.scrollLeft += navActive.getBoundingClientRect().left - navBox.getBoundingClientRect().left - 16;
+  }
+
   // Highlight the nav link of the section in view (home page only)
   var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href*="#"]'));
   var pairs = links.map(function (a) {
